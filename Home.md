@@ -1,5 +1,3 @@
-Welcome to the gin-downloader wiki!
-
 TODO improve wiki
 
 
