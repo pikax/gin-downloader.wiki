@@ -13,7 +13,7 @@ The alternative names, sometime have the language in parenthesis.
 
 
 ### Manga issues:
-**A Method to Make the Gentle World** is actually **Yasashii Sekai no Tsukurikata 31**
+**A Method to Make the Gentle World** is actually **Yasashii Sekai no Tsukurikata**
 
 
 
